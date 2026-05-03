@@ -1,35 +1,37 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Deiver Alejandro Murcia
+Fecha: 02 de Mayo de 2026
+Nombre de la rama: deiver_murcia_rocha
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta:  Si, dado que el titulo nos hace comprender que el formulario tiene como objeivo recopilar propuestas e ideas de la comunidad
+
 
 2. ¿El formulario explica para qué se usará la información?
 Respuesta:
+Si, para apoyar la gestio de informacion en una comunidad
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta: Si, estas resaltan con lo demás del formulario
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta: Si, dado que se evita usar lenguaje técnico y complejo
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta: Pide unicamente los datos necesarios, como el nombre el correo o número para un contacto posterior de ser necesario y el campo para dar la idea o propuesta 
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta: Si puesto que tiene u indicador en cada espacio para ser claro con la informacion que hay que colocar 
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta: Si es una checkbox
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta: Si, incitando a tomar acción y enviar el formulario para apoyar a su comunidad
 
 9. ¿La página se puede leer con facilidad?
-Respuesta:
+Respuesta: Si el texto es legible y los colores usados permiten su lectura sin generar agotamiento visual
 
 10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+Respuesta: Colocaria una un campo aparte para dar a conocer la ubicacion de la comunidad donde se tiene que realizar el apoyo
